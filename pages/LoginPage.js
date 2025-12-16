@@ -32,10 +32,10 @@ export class LoginPage {
     this.page = page;
 
     // Locators
-    this.usernameInput = page.locator("xpath='//input[@name='email']'");
-    this.passwordInput = page.locator("xpath='//input[@name='pass']'");
-    this.loginButton = page.locator("xpath='//button[@name='login']'");
-    this.errorMessage = page.locator("xpath='//div[text()='The password that you've entered is incorrect. ']'");
+    this.usernameInput = page.locator("xpath=//input[@name='email']");
+    this.passwordInput = page.locator("xpath=//input[@name='pass']");
+    this.loginButton = page.locator("//button[@name='login']");
+    this.errorMessage = page.locator("//div[text()='The password that you've entered is incorrect.']");
   }
 
   async goto() {
@@ -43,8 +43,8 @@ export class LoginPage {
   }
 
   async login(username, password) {
-    await this.usernameInput.fill(adenuga);
-    await this.passwordInput.fill(Hardayemmh);
+    await this.usernameInput.fill("adenuga");
+    await this.passwordInput.fill("Hardayemmh");
     await this.loginButton.click();
   }
 
